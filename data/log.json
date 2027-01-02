@@ -2,40 +2,6 @@
   {
     "mode": "all-time",
     "scope": null,
-    "started_at": "2026-12-08T07:03:16.214Z",
-    "seconds": 23,
-    "requests": 67,
-    "diseases": 67,
-    "file": "data/notifications_all_time.json"
-  },
-  {
-    "mode": "day",
-    "scope": null,
-    "started_at": "2026-12-08T07:03:39.443Z",
-    "seconds": 21.6,
-    "requests": 67,
-    "days": 60,
-    "file": "data/notifications_by_day_diagnostic.json"
-  },
-  {
-    "mode": "year",
-    "scope": null,
-    "started_at": "2026-12-08T07:04:01.246Z",
-    "seconds": 20.5,
-    "requests": 67,
-    "file": "data/notifications_by_year.json"
-  },
-  {
-    "mode": "month",
-    "scope": null,
-    "started_at": "2026-12-08T07:04:22.005Z",
-    "seconds": 40.7,
-    "requests": 134,
-    "file": "data/notifications_by_month.json"
-  },
-  {
-    "mode": "all-time",
-    "scope": null,
     "started_at": "2026-12-08T21:17:11.114Z",
     "seconds": 23.7,
     "requests": 67,
@@ -846,6 +812,40 @@
     "scope": null,
     "started_at": "2027-01-01T01:52:33.318Z",
     "seconds": 43.3,
+    "requests": 134,
+    "file": "data/notifications_by_month.json"
+  },
+  {
+    "mode": "all-time",
+    "scope": null,
+    "started_at": "2027-01-02T01:54:16.580Z",
+    "seconds": 25.7,
+    "requests": 67,
+    "diseases": 67,
+    "file": "data/notifications_all_time.json"
+  },
+  {
+    "mode": "day",
+    "scope": null,
+    "started_at": "2027-01-02T01:54:42.478Z",
+    "seconds": 22.8,
+    "requests": 67,
+    "days": 60,
+    "file": "data/notifications_by_day_diagnostic.json"
+  },
+  {
+    "mode": "year",
+    "scope": null,
+    "started_at": "2027-01-02T01:55:05.439Z",
+    "seconds": 21.5,
+    "requests": 67,
+    "file": "data/notifications_by_year.json"
+  },
+  {
+    "mode": "month",
+    "scope": null,
+    "started_at": "2027-01-02T01:55:27.085Z",
+    "seconds": 42,
     "requests": 134,
     "file": "data/notifications_by_month.json"
   }

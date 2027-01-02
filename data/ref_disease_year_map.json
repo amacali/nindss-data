@@ -1,5 +1,5 @@
 {
-  "last_refreshed": "2027-01-01T03:38:02+11:00",
+  "last_refreshed": "2027-01-02T03:37:23+11:00",
   "floor_year": 1938,
   "diseases": {
     "Anthrax": {
@@ -138,7 +138,7 @@
     },
     "COVID-19": {
       "first_year": 2020,
-      "last_year": 2026,
+      "last_year": 2027,
       "years": [
         2020,
         2021,
@@ -146,7 +146,8 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ]
     },
     "Campylobacteriosis": {
@@ -903,7 +904,7 @@
     },
     "Influenza (laboratory confirmed)": {
       "first_year": 2001,
-      "last_year": 2026,
+      "last_year": 2027,
       "years": [
         2001,
         2002,
@@ -930,7 +931,8 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ]
     },
     "Invasive Group A Streptococcal disease (iGAS)": {
@@ -1543,7 +1545,7 @@
     },
     "Respiratory syncytial virus (RSV)": {
       "first_year": 2003,
-      "last_year": 2026,
+      "last_year": 2027,
       "years": [
         2003,
         2008,
@@ -1561,7 +1563,8 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ]
     },
     "Ross River virus infection": {
